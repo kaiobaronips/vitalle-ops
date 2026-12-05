@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "supabase-keepalive": {
+      "schedule": "0 9 * * *",
+      "timezone": "America/Sao_Paulo",
+      "path": "/api/health/db",
+      "requestMethod": "GET"
+    }
+  }
+}
